@@ -240,4 +240,6 @@ Use this module only for personal learning, research and authorized testing. Do 
 
 ## 14. License
 
-This is a personal experimental project with no open-source license declared. The referenced Keep-Music-Playing is licensed under Apache License 2.0; if you plan to distribute this project, add your own `LICENSE` and copyright notice.
+This project is released under the [Apache License 2.0](LICENSE). Copyright © 2026 H1DDENADM1N.
+
+The referenced Keep-Music-Playing by the same author is also licensed under Apache License 2.0; third-party dependencies (such as LSPosed / libxposed API and the Gradle Wrapper) remain under their own licenses. The software is provided "as is", without warranty of any kind; see [LICENSE](LICENSE) for the full terms.

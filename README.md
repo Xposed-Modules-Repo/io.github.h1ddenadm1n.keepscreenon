@@ -240,4 +240,6 @@ flowchart TD
 
 ## 14. 许可证
 
-本项目为个人实验用途，未声明开源许可证。架构参考的 Keep-Music-Playing 采用 Apache License 2.0；如计划公开分发，请自行补充 `LICENSE` 文件与版权信息。
+本项目采用 [Apache License 2.0](LICENSE) 发布，版权所有 © 2026 H1DDENADM1N。
+
+架构参考的同作者项目 Keep-Music-Playing 同样采用 Apache License 2.0；第三方依赖（如 LSPosed / libxposed API、Gradle Wrapper）按各自许可证执行。本项目按“原样”提供，不附带任何担保；完整条款详见 [LICENSE](LICENSE)。
