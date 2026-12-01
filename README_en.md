@@ -13,6 +13,12 @@
 | Application ID | `io.github.h1ddenadm1n.keepscreenon` |
 | Scope | System framework (system_server) + System UI |
 
+| Download / Release | Link |
+| --- | --- |
+| LSPosed module page | https://modules.lsposed.org/module/io.github.h1ddenadm1n.keepscreenon |
+| All versions / Releases | https://github.com/Xposed-Modules-Repo/io.github.h1ddenadm1n.keepscreenon/releases |
+| Source | https://github.com/H1DDENADM1N/Keep-Screen-On |
+
 The module does not modify any third-party app code. It hooks the system power, input and lock-screen paths inside **system_server** and **System UI**, and pushes configuration from the module UI immediately. The architecture follows Keep-Music-Playing by the same author (libxposed API 102, same config bus and remote config-file publishing).
 
 ## 1. Feature overview
