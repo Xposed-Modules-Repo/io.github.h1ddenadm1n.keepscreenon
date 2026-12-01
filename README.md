@@ -13,6 +13,12 @@
 | 应用 ID | `io.github.h1ddenadm1n.keepscreenon` |
 | 作用域 | 系统框架（system_server）+ System UI |
 
+| 下载 / 发布 | 链接 |
+| --- | --- |
+| LSPosed 模块页 | https://modules.lsposed.org/module/io.github.h1ddenadm1n.keepscreenon |
+| 全部版本 / Releases | https://github.com/Xposed-Modules-Repo/io.github.h1ddenadm1n.keepscreenon/releases |
+| 源码 | https://github.com/H1DDENADM1N/Keep-Screen-On |
+
 模块不修改任何第三方应用代码，只在 **system_server** 与 **System UI** 中挂钩系统电源、输入与锁屏链路，并通过模块界面即时下发配置。架构参考自同作者的 Keep-Music-Playing（libxposed API 102、配置总线与远程配置文件发布方式一致）。
 
 ## 1. 功能概览
